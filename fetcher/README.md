@@ -5,7 +5,7 @@ Petite lib Java (Jdbi) pour lire les lignes d'une table : select all, select by 
 ## Build
 
 ```bash
-mvn package          # -> target/fetcher-1.0.0.jar
+mvn package          # -> target/fetcher-1.0.0-SNAPSHOT.jar
 mvn install          # pour l'utiliser dans un autre projet Maven
 ```
 
@@ -22,7 +22,7 @@ Dans le projet qui l'utilise :
 <dependency>
     <groupId>angeli.lib</groupId>
     <artifactId>fetcher</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.0-SNAPSHOT</version>
 </dependency>
 <!-- + le driver JDBC de ta base, ex. org.postgresql:postgresql -->
 ```
