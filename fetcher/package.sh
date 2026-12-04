@@ -15,7 +15,7 @@ export DB_URL="${DB_URL:-jdbc:postgresql://localhost:5432/gestion_hr}"
 export DB_USER="${DB_USER:-postgres}"
 export DB_PASSWORD="${DB_PASSWORD:-postgres}"
 
-JAR=target/fetcher-1.0.0.jar
+JAR=target/fetcher-1.0.0-SNAPSHOT.jar
 OUT=target/test-pg
 
 echo "== 1/3 Build du jar + tests JUnit"
